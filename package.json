@@ -1,0 +1,13 @@
+{
+  "name": "refinement-skill-for-all-plans",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cursor refinement skill for all implementation plans",
+  "scripts": {
+    "pages:deploy": "wrangler pages deploy public --project-name=refinement-skill-for-all-plans",
+    "pages:dev": "wrangler pages dev public"
+  },
+  "devDependencies": {
+    "wrangler": "^4.97.0"
+  }
+}
